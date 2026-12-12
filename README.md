@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Gunjan 👋
 
-<!--
-**gunjjannn07/gunjjannn07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### IT Student | Exploring Cybersecurity & Software Development
 
-Here are some ideas to get you started:
+I'm an Information Technology student currently in my learning phase, building a strong foundation in programming and computer science.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm particularly interested in cybersecurity and want to explore software development to understand how applications are designed, built, and secured.
+
+I believe in learning by doing, experimenting with new technologies, and developing practical skills through hands-on projects.
+
+### 🌱 Currently Learning
+
+- Python Programming
+- Computer Science Fundamentals
+- Git & GitHub
+
+### 🔍 Exploring
+
+- Cybersecurity
+- Software Development
+- Artificial Intelligence
+
+### 🛠️ Tools & Technologies
+
+- Git
+- GitHub
+- Visual Studio code
+
+### 🎯 My Learning Goals
+
+- Build strong programming fundamentals.
+- Develop problem-solving skills.
+- Explore cybersecurity concepts and practices.
+- Gain hands-on software development experience.
+- Build projects and continuously improve my technical skills.
+
+### 🤝 Let's Connect
+
+---
+
+*Learning, exploring, and building one step at a time.*
